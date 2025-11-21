@@ -1,11 +1,10 @@
 {
-  "name": "browser-use-server",
+  "name": "@iflow-mcp/cline-browser-use-mcp",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
-    "browser-use-server": "./build/index.js"
+    "cline-browser-use-mcp": "./build/index.js"
   },
   "files": [
     "build"
